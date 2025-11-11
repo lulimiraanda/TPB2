@@ -1,1 +1,18 @@
+# Build output
+target/
+
+# IDE files
+.classpath
+.project
+.settings/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Eclipse specific
+.metadata/
 target/
